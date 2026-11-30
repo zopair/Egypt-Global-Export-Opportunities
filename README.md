@@ -90,3 +90,7 @@ Egypt Global Export Opportunities is an independent, zero-cost static MVP/POC (A
 **Founder & Developer:** Aly Hussein Zopair — Live preview: https://zopair.github.io/Egypt-Global-Export-Opportunities/
 
 </div>
+
+---
+
+**Ownership certificate:** [ZOP-2026-018](https://zopair.github.io/product-ownership/certificate.html?no=ZOP-2026-018) — this work is recorded in the public ownership register at <https://zopair.github.io/product-ownership/>.
