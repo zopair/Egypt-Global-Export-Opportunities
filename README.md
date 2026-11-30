@@ -94,3 +94,14 @@ Egypt Global Export Opportunities is an independent, zero-cost static MVP/POC (A
 ---
 
 **Ownership certificate:** [ZOP-2026-018](https://zopair.github.io/product-ownership/certificate.html?no=ZOP-2026-018) — this work is recorded in the public ownership register at <https://zopair.github.io/product-ownership/>.
+
+## Ask the Export Guide (AI assistant)
+
+This version adds an optional AI assistant built with the open-source Agentic Web runtime (Apache 2.0, github.com/cognizant-ai-labs/agentic-web) for the Open Agentic Web Challenge.
+
+- It only reads the simulated demo data in `data/*.json`. It changes nothing on the page.
+- Four read-only actions: search opportunities, list filters, get trade agreements, get data status (`site-actions.js`).
+- Bring your own key: the visitor connects their own AI provider in the page settings. The key stays in the visitor's browser. The site host pays nothing.
+- The page works the same without a key.
+- All opportunity data is simulated demo data, not real buyers or offers.
+- Tests: `node --test "tests/*.test.mjs"`
