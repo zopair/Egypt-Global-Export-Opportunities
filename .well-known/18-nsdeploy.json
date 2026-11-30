@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "egypt_export_guide",
+      "front_man": "export_guide",
+      "aliases": [
+        "egypt_export_guide",
+        "export_guide"
+      ],
+      "url": "egypt_export_guide"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}
