@@ -1,0 +1,10 @@
+{
+  "networks": [
+    {
+      "name": "egypt_export_guide"
+    }
+  ],
+  "actions": {
+    "version": 1
+  }
+}
